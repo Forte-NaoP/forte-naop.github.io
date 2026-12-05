@@ -1,6 +1,6 @@
 const swconf = {
   
-    cacheName: 'chirpy-1796450248',resources: [
+    cacheName: 'chirpy-1796484058',resources: [
       '/assets/css/jekyll-theme-chirpy.css',
       '/',
       
